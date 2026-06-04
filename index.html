@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para mi amor</title>
+    <style>
+        body { font-family: 'Arial', sans-serif; text-align: center; padding-top: 50px; background-color: #ffe6e6; }
+        .contenedor { display: none; margin-top: 20px; }
+        button { padding: 10px 20px; margin: 10px; cursor: pointer; border: none; border-radius: 10px; background-color: #ff8080; color: white; font-weight: bold; }
+        #mensajeFinal { font-size: 24px; color: #d63384; font-weight: bold; display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="paso1">
+        <h1>¿Me amas?</h1>
+        <button onclick="mostrar('paso2')">Sí</button>
+        <button onclick="alert('¡Inténtalo de nuevo, amor!')">¿Estás seguro?</button>
+    </div>
+
+    <div id="paso2" class="contenedor">
+        <h1>¿Estás feliz de estar conmigo?</h1>
+        <button onclick="mostrar('paso3')">Sí</button>
+        <button onclick="alert('¡Piénsalo bien!')">¿Estás seguro?</button>
+    </div>
+
+    <div id="paso3" class="contenedor">
+        <h1>¿Realmente seguro?</h1>
+        <button onclick="mostrar('final')">Súper súper seguro</button>
+    </div>
+
+    <div id="final" class="contenedor">
+        <p id="mensajeFinal">¡Yo también te amo! Eres mi vida, mi adoración. Es lo mejor que tengo en esta vida. Te amo, mi amorcito ❤️</p>
+    </div>
+
+    <script>
+        function mostrar(id) {
+            document.getElementById('paso1').style.display = 'none';
+            document.getElementById('paso2').style.display = 'none';
+            document.getElementById('paso3').style.display = 'none';
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
